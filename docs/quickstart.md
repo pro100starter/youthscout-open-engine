@@ -2,10 +2,10 @@
 
 ## Install and run offline
 
-From the source root, with Python 3.11 or newer:
+Use Linux with Python 3.11 or newer. From the source root:
 
 ```sh
-python -m venv .venv
+python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install .
 youthscout-engine --help
@@ -16,7 +16,7 @@ No Telegram token, Hermes or AI service is needed. The synthetic demo is offline
 and must report zero real Telegram publications. Its state is disposable; do not
 include `demo-state/` or any other runtime database in a source release.
 
-For exact dependency hashes use `requirements.lock`:
+To install hash-pinned runtime dependencies, use `requirements.lock`:
 
 ```sh
 python -m pip install --require-hashes -r requirements.lock
@@ -68,8 +68,8 @@ youthscout-engine deliver --config my-sources.yaml --db ./state.sqlite3 \
 
 Approval of a reviewed rejection is subject to the same 24-hour review window as
 the displayed notice; a changed short-card revision requires a fresh approval.
-Use a dedicated test channel and separate approval before any live send. The
-candidate verification used fake transports only and no real destination.
+Use a dedicated test channel and separate approval before any live send.
+Delivery for v0.1.0 was verified with fake transports only.
 
 ## Build and verification
 

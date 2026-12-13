@@ -1,38 +1,32 @@
 # YouthScout Open Engine
 
-A deterministic, explainable engine for monitoring public Telegram opportunity
-posts: it classifies them against a configurable policy, keeps every revision in
-SQLite, prepares cards, supports an explicit review workflow, and delivers only
-after policy, hold and link checks pass.
+YouthScout Open Engine helps student groups and youth organizations turn public
+Telegram posts about educational opportunities into reviewed, deduplicated
+listings. It classifies posts against a configurable policy, preserves revisions
+in SQLite, and checks application links before delivery. The first release
+includes an Erasmus+ policy pack and an offline demo.
 
-Version 0.1.0. MIT licensed. Derived from the private YouthScout automation
-through a curated code-only export. No upstream Git history, production
-database, captured third-party fixtures, channel configuration or credentials
-are included. See [provenance](docs/provenance.md) and the exact file inventory
-in `provenance/export.json`.
+[Version 0.1.0](https://github.com/pro100starter/youthscout-open-engine/releases/tag/v0.1.0) was published on
+13 December 2026 under the [MIT License](LICENSE). It is a code-only extraction
+of the private YouthScout deployment. See the [release provenance](docs/provenance.md)
+and [export inventory](provenance/export.json) for the scope of the extraction.
 
 ## Project Background
 
-YouthScout Open Engine is the open-source extraction of the engine that has been
-running the YouthScout Telegram channel since August 2026. The original project
-is a private repository and a production deployment; the figures below describe
-that original project, **not** this new repository.
+The engine grew out of [YouthScout](https://t.me/youthscout), a Telegram channel
+that has been sharing educational opportunities since August 2026. The following
+figures describe the original YouthScout deployment as of 13 December 2026:
 
-Original YouthScout, verified on 13 December 2026:
+- **275 channel subscribers**, recorded through the Telegram Bot API.
+- **63 unique opportunities published** between 14 September and 13 December
+  2026, counted from confirmed delivery receipts. Edits to an existing card
+  count toward the same opportunity.
+- **17 monitoring sources** configured and used by the collector.
+- **157 commits** in the original private repository through 9 December 2026.
 
-- development started on **1 August 2026**;
-- **157 commits** in the original private repository up to 9 December 2026;
-- **275 subscribers** of the public Telegram channel (Telegram Bot API);
-- **17 monitoring sources** configured and used by the collector;
-- **63 unique opportunities** published in the last 90 days, counted from the
-  delivery journal (distinct opportunities with a confirmed delivery receipt);
-- public channel: https://t.me/youthscout
-
-The delivery journal covers 14 September to 13 December 2026 and records 82
-published outbox rows for those 63 opportunities because card updates reuse the
-same Telegram message. This new repository has no stars, forks, users or
-downloads to report: it has not been published yet, and no artificial activity
-has been created.
+The public repository began with v0.1.0. Its technical verification is
+documented in the [release notes](RELEASE_NOTES.md) and
+[GitHub Actions](https://github.com/pro100starter/youthscout-open-engine/actions).
 
 ## What it does
 
@@ -54,11 +48,13 @@ credential path and cannot change classification.
 
 ## Quick start
 
-Python 3.11 or newer on Linux is required (`fcntl` and Unix resource limits are
-used). Windows is not supported by this release.
+Install Git and Python 3.11 or newer on Linux. The engine uses `fcntl` and Unix
+resource limits.
 
 ```sh
-python -m venv .venv
+git clone --branch v0.1.0 https://github.com/pro100starter/youthscout-open-engine.git
+cd youthscout-open-engine
+python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install .
 youthscout-engine --help
@@ -69,7 +65,7 @@ The demo uses authored synthetic content and an offline validating/recording
 transport. It publishes nothing to Telegram and needs no token, Hermes, OpenAI or
 other AI service.
 
-For hash-pinned installation:
+For installation with hash-pinned runtime dependencies:
 
 ```sh
 python -m pip install --require-hashes -r requirements.lock
@@ -79,6 +75,17 @@ python -m pip install --no-deps .
 See [quickstart](docs/quickstart.md) for collection, review and explicitly gated
 delivery. Collection and delivery are separate actions; never reuse production
 credentials while evaluating.
+
+## Try it with your organization
+
+Start with the offline demo above. To evaluate collection for your own
+opportunity feed, follow the [public collection guide](docs/quickstart.md#public-collection).
+It collects into a local SQLite database without publishing to Telegram.
+
+Share feedback through [GitHub Issues](https://github.com/pro100starter/youthscout-open-engine/issues).
+For a bug or installation problem, include your OS and Python version, the
+command you ran, and a synthetic example when possible. For security reports,
+follow the [security policy](SECURITY.md).
 
 ## Development
 

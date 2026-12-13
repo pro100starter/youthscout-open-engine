@@ -2,10 +2,7 @@
 
 ## Supported version
 
-Version 0.1.0 is the current release. A verified maintainer disclosure contact
-must be published before the repository accepts public reports; until then report
-a non-sensitive summary through an already trusted private channel. Do not post
-secrets in a public issue.
+Version 0.1.0 is the current release.
 
 ## Boundaries
 
@@ -27,9 +24,11 @@ to the working state and approval interface accordingly.
 
 ## Reporting
 
-Until a verified private contact is published, report only a non-sensitive summary
-to the repository owner via an already trusted private channel. Never include API
-keys, copied databases, full private payloads or unredacted transport errors.
+Use **Report a vulnerability** on the repository's
+[Security advisories page](https://github.com/pro100starter/youthscout-open-engine/security/advisories)
+to send a private report to the maintainer. Include the affected version, impact,
+and any relevant synthetic inputs or redacted logs. Keep vulnerability details
+out of public issues. Omit credentials, production data, and unredacted logs.
 
 ## Release gate
 
