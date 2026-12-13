@@ -1,0 +1,6 @@
+{
+  "policy": "erasmus",
+  "version": 1,
+  "max_undated_post_age_days": 30,
+  "full_funding_items": ["харчування", "food", "проживання", "accommodation", "переліт", "квитки", "квитків", "проїзд", "дорогу", "дорога", "travel", "flight", "flights"]
+}

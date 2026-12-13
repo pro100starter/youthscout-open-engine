@@ -1,0 +1,12 @@
+# First-party Erasmus policy selection template. No sources are enabled.
+# The implementation is youthscout.policies.erasmus; bundled policy literals
+# live in youthscout/policies/erasmus.json and are included in installed wheels.
+# Add explicit source rules using examples/synthetic.yaml as a schema example.
+config_version: 1
+policy: erasmus
+sources: []
+enrichment:
+  allowed_evidence_hosts: []
+  authoritative_evidence_hosts: []
+  trusted_application_hosts: []
+  max_links_per_post: 3

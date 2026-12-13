@@ -1,0 +1,50 @@
+{
+  "upstream": {
+    "repository": "https://github.com/pro100starter/YouthScout",
+    "commit": "1892ff0ddfc1da191afe606965e3b836ec4df8cd",
+    "observed_head_date": "2026-12-09T15:23:34+02:00"
+  },
+  "note": "New files written for the open engine, mapped to the upstream modules they were derived from. All are first-party work by the rights holder. No upstream test, fixture, workbook, configuration or database file was copied.",
+  "files": [
+    {
+      "path": "src/youthscout/policies/erasmus.py",
+      "origin": "split from src/youthscout/rules.py",
+      "changes": "Erasmus-specific regex/policy literals moved into a named policy module; source-identity exceptions and owner-specific cutoffs removed; generic RuleEngine facade kept in rules.py"
+    },
+    {
+      "path": "src/youthscout/policies/erasmus.json",
+      "origin": "literal policy constants extracted from src/youthscout/rules.py",
+      "changes": "funding terms and undated-post age limit only"
+    },
+    {
+      "path": "src/youthscout/policies/synthetic.py",
+      "origin": "new",
+      "changes": "authored synthetic posts and Telegram HTML for the offline demo"
+    },
+    {
+      "path": "src/youthscout/cli.py",
+      "origin": "derived from upstream src/youthscout/cli.py, audit_flow.py and review.py command flow",
+      "changes": "new demo/collect/deliver/review command surface; legacy signed bulk publish, Calibration and XLSX modes omitted; one-card pacing; explicit target and token-variable authorization"
+    },
+    {
+      "path": "src/youthscout/delivery.py",
+      "origin": "derived from upstream src/youthscout/main_flow.py and scripts/approve_card.py",
+      "changes": "reusable explicit review approval lifecycle; 24-hour window; exact observation binding; no CLI or AI dependency"
+    },
+    {
+      "path": "src/youthscout/ingestion.py",
+      "origin": "derived from upstream collection loop in src/youthscout/cli.py and audit_flow.py",
+      "changes": "send-free collection adapter; audit evidence persistence; raw_hash guarded backlog completion"
+    },
+    {
+      "path": "tests/",
+      "origin": "new synthetic test suite",
+      "changes": "authored fixtures and regression tests; upstream tests and captured fixtures were not copied"
+    },
+    {
+      "path": "policy_packs/erasmus.yaml",
+      "origin": "new selection template",
+      "changes": "no sources enabled; documents how a policy pack is selected"
+    }
+  ]
+}

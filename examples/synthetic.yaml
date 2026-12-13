@@ -1,0 +1,21 @@
+# Synthetic placeholders only. Use `youthscout-engine demo` for offline execution.
+# `collect` performs real public network reads; replace the synthetic username.
+config_version: 1
+policy: erasmus
+main_card_layout: v1
+sources:
+  - type: telegram
+    username: synthetic_mobility
+    url: https://t.me/synthetic_mobility
+    ngo: Synthetic Organization
+    enabled: true
+    must: [Erasmus+, Еразмус+]
+    any_of: [Youth Exchange, Training Course, молодіжний обмін, тренінговий курс]
+    exclude: [internship, volunteering]
+    categorization: synthetic
+  # Source-specific eligibility is expressed in explicit term lists, never identity exceptions.
+enrichment:
+  allowed_evidence_hosts: [apply.example.org]
+  authoritative_evidence_hosts: []
+  trusted_application_hosts: [apply.example.org]
+  max_links_per_post: 3

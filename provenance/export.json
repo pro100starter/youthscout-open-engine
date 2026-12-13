@@ -1,0 +1,145 @@
+{
+  "upstream_commit": "1892ff0ddfc1da191afe606965e3b836ec4df8cd",
+  "upstream_repository": "https://github.com/pro100starter/YouthScout",
+  "history_imported": false,
+  "files": [
+    {
+      "upstream_path": "src/youthscout/__init__.py",
+      "export_path": "src/youthscout/__init__.py",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "initial_export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "upstream_path": "src/youthscout/_pdf_worker.py",
+      "export_path": "src/youthscout/_pdf_worker.py",
+      "upstream_sha256": "ee2272a2827eafed972c872fa81223376c06ee01b608d279d289d0b5bab7895a",
+      "initial_export_sha256": "ee2272a2827eafed972c872fa81223376c06ee01b608d279d289d0b5bab7895a"
+    },
+    {
+      "upstream_path": "src/youthscout/audit.py",
+      "export_path": "src/youthscout/audit.py",
+      "upstream_sha256": "41fed92c35de61d063a6b1b8611c8e431e9968983bb0fa4b2ebcdaf03a10216c",
+      "initial_export_sha256": "082703cf1b20e17f19548abe5ab72145b415de82ffcf64f83315344a5b21ddcc"
+    },
+    {
+      "upstream_path": "src/youthscout/audit_flow.py",
+      "export_path": "src/youthscout/audit_flow.py",
+      "upstream_sha256": "5cbd493b064cb368f6ab3dae5a3bcd75b944a1ca752f387d12766a6faa0cec06",
+      "initial_export_sha256": "5cbd493b064cb368f6ab3dae5a3bcd75b944a1ca752f387d12766a6faa0cec06"
+    },
+    {
+      "upstream_path": "src/youthscout/card.py",
+      "export_path": "src/youthscout/card.py",
+      "upstream_sha256": "0984670c79cc1b120d76a7421d222667c339f8a210439c290f754eebe1383916",
+      "initial_export_sha256": "6dbdeabc42ceddc0375899154ab1535add3635c47c70f239643b4f5008ad285c"
+    },
+    {
+      "upstream_path": "src/youthscout/card_quality.py",
+      "export_path": "src/youthscout/card_quality.py",
+      "upstream_sha256": "9ef349bd1a65e3d172d91ad2598bc4a36c1d324851b69c6be6f30328d1aedd97",
+      "initial_export_sha256": "9ef349bd1a65e3d172d91ad2598bc4a36c1d324851b69c6be6f30328d1aedd97"
+    },
+    {
+      "upstream_path": "src/youthscout/config.py",
+      "export_path": "src/youthscout/config.py",
+      "upstream_sha256": "b8250c2e73f659e4d2aba0394ab2d6bd2d14b1468d6518ac64237bca2a5a4c0d",
+      "initial_export_sha256": "b8250c2e73f659e4d2aba0394ab2d6bd2d14b1468d6518ac64237bca2a5a4c0d"
+    },
+    {
+      "upstream_path": "src/youthscout/cursor.py",
+      "export_path": "src/youthscout/cursor.py",
+      "upstream_sha256": "08e5b5b2da27aebdd297e82e62ccb4c5acf2c57db17d9dd17f2e3bd867a6dbd7",
+      "initial_export_sha256": "08e5b5b2da27aebdd297e82e62ccb4c5acf2c57db17d9dd17f2e3bd867a6dbd7"
+    },
+    {
+      "upstream_path": "src/youthscout/dedup.py",
+      "export_path": "src/youthscout/dedup.py",
+      "upstream_sha256": "60416a4f2e0352bf54879240c4844fde6c233d5c8aff88dd1eb0cc57e86adbac",
+      "initial_export_sha256": "60416a4f2e0352bf54879240c4844fde6c233d5c8aff88dd1eb0cc57e86adbac"
+    },
+    {
+      "upstream_path": "src/youthscout/enrichment.py",
+      "export_path": "src/youthscout/enrichment.py",
+      "upstream_sha256": "58f43c3efd167bbf96a73cbe6dc64b31e0244f6f4ab5d8e059d4c694efcd95c0",
+      "initial_export_sha256": "58f43c3efd167bbf96a73cbe6dc64b31e0244f6f4ab5d8e059d4c694efcd95c0"
+    },
+    {
+      "upstream_path": "src/youthscout/extraction.py",
+      "export_path": "src/youthscout/extraction.py",
+      "upstream_sha256": "e68515f26c5dbc0d4a91d771f66a5302678a7427c27bc71dc6ad7165c1bf8c3c",
+      "initial_export_sha256": "e68515f26c5dbc0d4a91d771f66a5302678a7427c27bc71dc6ad7165c1bf8c3c"
+    },
+    {
+      "upstream_path": "src/youthscout/form_presentation.py",
+      "export_path": "src/youthscout/form_presentation.py",
+      "upstream_sha256": "c942795a0cc55f70d67e0e9b3da0836be5fd3456fa24259102c09ea2c692a6d3",
+      "initial_export_sha256": "c942795a0cc55f70d67e0e9b3da0836be5fd3456fa24259102c09ea2c692a6d3"
+    },
+    {
+      "upstream_path": "src/youthscout/future_formats.py",
+      "export_path": "src/youthscout/future_formats.py",
+      "upstream_sha256": "e92520d9f855915f957b5baf25ec46ef8e6683f779329e27f4f70a3fd02323f4",
+      "initial_export_sha256": "e92520d9f855915f957b5baf25ec46ef8e6683f779329e27f4f70a3fd02323f4"
+    },
+    {
+      "upstream_path": "src/youthscout/link_policy.py",
+      "export_path": "src/youthscout/link_policy.py",
+      "upstream_sha256": "8ed237afb771317fadd6419adcef08bd0b7407df24b4e80a5b079a3991334d4c",
+      "initial_export_sha256": "8ed237afb771317fadd6419adcef08bd0b7407df24b4e80a5b079a3991334d4c"
+    },
+    {
+      "upstream_path": "src/youthscout/link_validation.py",
+      "export_path": "src/youthscout/link_validation.py",
+      "upstream_sha256": "737d0cf6b1ca0634854350560248fa0ce6a20e6e4a555fea893baa595c47bf30",
+      "initial_export_sha256": "fb6b9b59d60ae7af20079583b5ba0067d885ad6846dea8100da5d59abd26a401"
+    },
+    {
+      "upstream_path": "src/youthscout/main_flow.py",
+      "export_path": "src/youthscout/main_flow.py",
+      "upstream_sha256": "7838aae36617ab31326e608e458b292917758fe5e9cfbc1e7d43facd11195b3c",
+      "initial_export_sha256": "1d6602f4a8198e4c8ad6a0bdf92818e48bbbef8196b9b7dccf4e3af02e388f27"
+    },
+    {
+      "upstream_path": "src/youthscout/models.py",
+      "export_path": "src/youthscout/models.py",
+      "upstream_sha256": "348c768945e2ffbd23fa0baabadc4fa6eeb1c99f892f0f508032425089bc68fa",
+      "initial_export_sha256": "348c768945e2ffbd23fa0baabadc4fa6eeb1c99f892f0f508032425089bc68fa"
+    },
+    {
+      "upstream_path": "src/youthscout/publisher.py",
+      "export_path": "src/youthscout/publisher.py",
+      "upstream_sha256": "4ce6a7070203e65b66bdf81386f372ef7bcd96ece0f88753dff6edcc6461d173",
+      "initial_export_sha256": "65837a6115992321647847073df8b87a34b01dc575f241a21c451ceac6556791"
+    },
+    {
+      "upstream_path": "src/youthscout/quality_gate.py",
+      "export_path": "src/youthscout/quality_gate.py",
+      "upstream_sha256": "af58cd5b0dc3e160fdaff2b5815a6b3a478cc0b754ad635cb6206d46c086a7e7",
+      "initial_export_sha256": "af58cd5b0dc3e160fdaff2b5815a6b3a478cc0b754ad635cb6206d46c086a7e7"
+    },
+    {
+      "upstream_path": "src/youthscout/review.py",
+      "export_path": "src/youthscout/review.py",
+      "upstream_sha256": "b556998640e6206e7058011c7fc50811b0a0e41f0d353a93aa27fd031d762f1c",
+      "initial_export_sha256": "a52cd844917ad35717c6fc3288ed4edd728bec20cd7786a1dae46eab597ef852"
+    },
+    {
+      "upstream_path": "src/youthscout/rules.py",
+      "export_path": "src/youthscout/rules.py",
+      "upstream_sha256": "dccbb3adf37ee1b62890c41d9477dec1dab246103b97ec7bbe38e20027577447",
+      "initial_export_sha256": "dccbb3adf37ee1b62890c41d9477dec1dab246103b97ec7bbe38e20027577447"
+    },
+    {
+      "upstream_path": "src/youthscout/scraper.py",
+      "export_path": "src/youthscout/scraper.py",
+      "upstream_sha256": "b0685b7f7c21e61b07b12883f71947ea309182d03e45cb19ea4b6c8e3ac55481",
+      "initial_export_sha256": "b0685b7f7c21e61b07b12883f71947ea309182d03e45cb19ea4b6c8e3ac55481"
+    },
+    {
+      "upstream_path": "src/youthscout/storage.py",
+      "export_path": "src/youthscout/storage.py",
+      "upstream_sha256": "2682fe6290eb2b6374a7547383a477a2839d8db187d5a366da5e3f8d269b007a",
+      "initial_export_sha256": "b73cd59371c7d9bc2c8d97a9bb14481a8a15b1a008546bf425330b818f58210f"
+    }
+  ]
+}

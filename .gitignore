@@ -1,0 +1,16 @@
+# Local environment and runtime artifacts are never release content.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+demo-state/

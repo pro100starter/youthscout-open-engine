@@ -1,0 +1,57 @@
+name: Candidate verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: astral-sh/setup-uv@d0d8abe699bfb85fec6de9f7adb5ae17292296ff # v6
+      - run: uv sync --frozen --extra test --extra release
+      - run: uv run --frozen --extra test python -m pytest -p no:cacheprovider
+      - run: uv pip check
+      - run: python tools/scan_export.py
+      - name: Build source and wheel
+        run: uv run --frozen --extra release python -m build --outdir "$RUNNER_TEMP/packages"
+      - name: Install wheel in clean environment and exercise offline CLI
+        shell: bash
+        run: |
+          uv venv "$RUNNER_TEMP/fresh"
+          uv pip install --python "$RUNNER_TEMP/fresh/bin/python" --require-hashes -r requirements.lock
+          uv pip install --python "$RUNNER_TEMP/fresh/bin/python" --no-deps "$RUNNER_TEMP"/packages/*.whl
+          cd "$RUNNER_TEMP"
+          env -u PYTHONPATH fresh/bin/youthscout-engine --help
+          env -u PYTHONPATH fresh/bin/youthscout-engine demo --state-dir "$RUNNER_TEMP/demo"
+  dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@d0d8abe699bfb85fec6de9f7adb5ae17292296ff # v6
+      - run: uv sync --frozen --extra release
+      - run: uv run --frozen --extra release pip-audit -r requirements.lock --require-hashes
+      - run: uv run --frozen --extra release pip-audit -r requirements-dev.lock --require-hashes
+      - name: Generate runtime SBOM from locked requirements
+        run: uv run --frozen --extra release cyclonedx-py requirements requirements.lock --output-format JSON --output-file sbom-runtime.cdx.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: dependency-sbom
+          path: sbom-runtime.cdx.json
+# No publishing, deployment, scheduled collection or Telegram secrets are configured.

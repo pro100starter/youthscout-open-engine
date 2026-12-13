@@ -1,0 +1,446 @@
+{
+  "scope": "isolated development environment; not all are runtime dependencies",
+  "packages": [
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "arrow",
+      "version": "1.4.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "attrs",
+      "version": "26.1.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "beautifulsoup4",
+      "version": "4.12.3"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": null,
+      "name": "boolean.py",
+      "version": "5.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "build",
+      "version": "1.6.1"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "Apache-2.0",
+      "name": "CacheControl",
+      "version": "0.15.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "license_expression": null,
+      "name": "certifi",
+      "version": "2026.11.20"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "0BSD",
+      "name": "chardet",
+      "version": "7.7.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": null,
+      "name": "charset-normalizer",
+      "version": "3.5.3"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": null,
+      "name": "coverage",
+      "version": "7.18.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "cyclonedx-bom",
+      "version": "7.6.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "cyclonedx-python-lib",
+      "version": "11.14.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "license_expression": null,
+      "name": "defusedxml",
+      "version": "0.7.1"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "et_xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "filelock",
+      "version": "4.5.3"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MPL-2.0",
+      "name": "fqdn",
+      "version": "1.6.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "BSD-3-Clause",
+      "name": "idna",
+      "version": "3.22"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "iniconfig",
+      "version": "2.3.1"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: ISC License (ISCL)"
+      ],
+      "license_expression": null,
+      "name": "isoduration",
+      "version": "20.11.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "BSD-3-Clause",
+      "name": "jsonpointer",
+      "version": "3.12"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "jsonschema",
+      "version": "4.26.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "lark",
+      "version": "1.3.1"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": null,
+      "name": "license-expression",
+      "version": "30.4.4"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": null,
+      "name": "lxml",
+      "version": "6.2.1"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "markdown-it-py",
+      "version": "4.3.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "Apache-2.0",
+      "name": "msgpack",
+      "version": "1.2.4"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "packageurl-python",
+      "version": "0.17.6"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "name": "packaging",
+      "version": "26.4"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "pip",
+      "version": "26.3.1"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": null,
+      "name": "pip-requirements-parser",
+      "version": "32.0.1"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "pip_api",
+      "version": "0.0.35"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "pip_audit",
+      "version": "2.10.1"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "platformdirs",
+      "version": "4.14.10"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "pluggy",
+      "version": "1.7.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "py-serializable",
+      "version": "2.2.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "BSD-2-Clause",
+      "name": "Pygments",
+      "version": "2.21.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "pyparsing",
+      "version": "3.3.3"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "BSD-3-Clause",
+      "name": "pypdf",
+      "version": "6.21.4"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "pyproject_hooks",
+      "version": "1.3.3"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "pytest",
+      "version": "9.0.3"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": "MIT",
+      "name": "pytest-cov",
+      "version": "7.1.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "PyYAML",
+      "version": "6.0.3"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "referencing",
+      "version": "0.37.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "requests",
+      "version": "2.33.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "rfc3339-validator",
+      "version": "0.1.4"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "rfc3986-validator",
+      "version": "0.1.1"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": "MIT",
+      "name": "rfc3987-syntax",
+      "version": "1.1.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "rich",
+      "version": "15.0.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "rpds-py",
+      "version": "2026.9.1"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "license_expression": null,
+      "name": "sortedcontainers",
+      "version": "2.4.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": "MIT",
+      "name": "soupsieve",
+      "version": "4.1.5"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "tomli",
+      "version": "2.5.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "tomli_w",
+      "version": "1.2.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "PSF-2.0",
+      "name": "typing_extensions",
+      "version": "4.16.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": null,
+      "name": "tzdata",
+      "version": "2026.6"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "license_expression": null,
+      "name": "uri-template",
+      "version": "1.3.0"
+    },
+    {
+      "license_classifiers": [],
+      "license_expression": "MIT",
+      "name": "urllib3",
+      "version": "2.8.0"
+    },
+    {
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "license_expression": null,
+      "name": "webcolors",
+      "version": "25.10.0"
+    }
+  ]
+}
